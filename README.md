@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/OwaisMunawar/stride/actions/workflows/ci.yml/badge.svg)](https://github.com/OwaisMunawar/stride/actions/workflows/ci.yml)
 [![Expo SDK 58](https://img.shields.io/badge/Expo%20SDK-58-000020?logo=expo&logoColor=white)](https://docs.expo.dev/versions/v58.0.0/)
-[![React Native 0.88](https://img.shields.io/badge/React%20Native-0.86-61DAFB?logo=react&logoColor=black)](https://reactnative.dev)
+[![React Native 0.88](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=black)](https://reactnative.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
