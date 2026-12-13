@@ -3,8 +3,8 @@
 **A run and ride tracker for iOS and Android that keeps recording with the phone locked: live route on the map, a Live Activity in the Dynamic Island, and a coach that reads your history.**
 
 [![CI](https://github.com/OwaisMunawar/stride/actions/workflows/ci.yml/badge.svg)](https://github.com/OwaisMunawar/stride/actions/workflows/ci.yml)
-[![Expo SDK 57](https://img.shields.io/badge/Expo%20SDK-57-000020?logo=expo&logoColor=white)](https://docs.expo.dev/versions/v57.0.0/)
-[![React Native 0.86](https://img.shields.io/badge/React%20Native-0.86-61DAFB?logo=react&logoColor=black)](https://reactnative.dev)
+[![Expo SDK 58](https://img.shields.io/badge/Expo%20SDK-58-000020?logo=expo&logoColor=white)](https://docs.expo.dev/versions/v58.0.0/)
+[![React Native 0.88](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=black)](https://reactnative.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
@@ -92,7 +92,7 @@ Feature-first layout (`src/features/{recording,tracking,history,coach,export,set
 
 | Area          | Choice                                                                                                                                   |
 | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| App           | Expo SDK 57, React Native 0.86, React 19.2, Expo Router (native tabs), React Compiler, TypeScript strict with `noUncheckedIndexedAccess` |
+| App           | Expo SDK 58, React Native 0.88, React 19.2, Expo Router (native tabs), React Compiler, TypeScript strict with `noUncheckedIndexedAccess` |
 | Location      | `expo-location` background updates + `expo-task-manager`                                                                                 |
 | Maps          | `@maplibre/maplibre-react-native` 11, OpenFreeMap vector tiles                                                                           |
 | Live Activity | `expo-widgets` with `@expo/ui` SwiftUI components                                                                                        |

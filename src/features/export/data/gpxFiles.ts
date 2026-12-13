@@ -20,7 +20,7 @@ export function createGpxFiles(): GpxFiles {
       try {
         const file = new File(Paths.cache, fileName);
         if (file.exists) file.delete();
-        file.write(gpx);
+        await file.write(gpx);
         await Sharing.shareAsync(file.uri, {
           mimeType: 'application/gpx+xml',
           UTI: 'com.topografix.gpx',

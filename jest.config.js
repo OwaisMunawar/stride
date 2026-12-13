@@ -2,7 +2,7 @@
 module.exports = {
   preset: 'jest-expo/ios',
   // Worklets ships native-only entry points; this resolver picks the JS ones.
-  resolver: 'react-native-worklets/jest/resolver',
+  resolver: 'react-native-reanimated/jest/resolver',
   setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
   // Screen tests seed a real SQLite database; the first one in a worker also
   // pays for transforming the app, which can exceed the 5 s default on CI.
