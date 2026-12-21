@@ -66,12 +66,12 @@
     "eslint": "^9.39.5",
     "eslint-config-expo": "~58.0.0",
     "eslint-config-prettier": "^10.1.8",
-    "fast-check": "^4.10.3",
+    "fast-check": "^4.11.1",
     "jest": "~30.5.2",
-    "jest-expo": "~58.0.0",
-    "prettier": "^3.10.1",
+    "jest-expo": "~58.0.17",
+    "prettier": "^3.10.3",
     "typescript": "~6.0.3",
-    "babel-preset-expo": "~58.0.30"
+    "babel-preset-expo": "~58.0.31"
   },
   "expo": {
     "install": {
